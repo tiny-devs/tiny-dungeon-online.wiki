@@ -1,1 +1,5 @@
-Welcome to the tiny-dungeon-online wiki!
+# Tiny Land Wiki
+Welcome to the official Tiny Land documentation!
+
+## First Steps
+1. [Run the project locally](https://github.com/tiny-devs/tiny-dungeon-online/wiki/Running-the-project)
