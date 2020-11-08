@@ -1,14 +1,17 @@
 As the name says, it a simple, tiny game, there's no secret to it:  
 
-### Movement
+### Basic
+- Draw yourself at the home page by clicking and dragging
+- choose a name from 1 to 15 characters
+  - if it's not your first time logging in, and you are on the top 3, don't worry about picking a different name, your rank will still go up as you progress
 - arrow keys or WASD to move
 
 ### PvE
 - touch an enemy to start a fight
-  - you can only hit one at a time, but they all can hit you at the same time
-  - if you start a fight with some enemy, you can't fight any other before you kill the current enemy, unless you leave the room
-  - enemies have levels, just like you, so becareful, the far south/east you move, the stronger the enemies are
-  - enemies can drop coffee or gear
+- you can only hit one at a time, but they all can hit you at the same time
+- if you start a fight with some enemy, you can't fight any other before you kill the current enemy, unless you leave the room
+- enemies have levels, just like you, so becareful, the far south/east you move, the stronger the enemies are
+- enemies can drop coffee or gear
 
 ### Items
 - you can pick items by walking on them
