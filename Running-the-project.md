@@ -3,13 +3,15 @@
 You should have these installed before anything else
 - [Deno](https://deno.land/#installation)
 - [Node](https://nodejs.org/en/download/)
-- [Yarn](https://classic.yarnpkg.com/en/docs/install/#windows-stable)
+- [Yarn](https://classic.yarnpkg.com/en/docs/install/)
+- [Typescript](https://www.typescriptlang.org/download)
 ### optional
 You don't need it to run or to develop the project
-- [MySQL](https://dev.mysql.com/downloads/) (only used on the rank system)
+- [Git](https://git-scm.com/downloads) (if you want to contribute to this repository)
+- [MySQL](https://dev.mysql.com/downloads/) (only used in the rank system)
 
 ## Setup
-- Clone the project
+- Clone (or download) the project
 `git clone https://github.com/tiny-devs/tiny-dungeon-online.git`
 - On the terminal, go to the root folder, then go to _"client"_  
 (_"tiny-dungeon-online/client"_) and run
