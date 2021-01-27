@@ -1,3 +1,5 @@
+Welcome to Tiny Land. It's map consists of a 100 rooms, filled with monsters and quests. You may be wondering now "how do I even play it?"
+
 As the name says, it a simple, tiny game, there's no secret to it:  
 
 ### Basic
