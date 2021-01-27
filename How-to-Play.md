@@ -24,7 +24,7 @@ As the name says, it a simple, tiny game, there's no secret to it:
 
 ### NPCs and Quests
 - to talk to an npc just move towards it
-- if a red text shows up, it means you started a quest (there are currently 2 and they are not yet saved, if you leave the game, they'll reset)
+- if a red text shows up, it means you started a quest
 
 ### Misc
 - press enter to focus on the chat
