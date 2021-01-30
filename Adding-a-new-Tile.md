@@ -35,13 +35,15 @@ We have 4 types of tiles: background, solid, items and enemies/npcs. As the name
 For this example let's turn your tile into a background tile, like the grass we are always stepping our feet on.
 
 ## Server side
-Background tiles are entirely visual. They're only purpose is to make the world look nicer, there is no rule that needs to be implemented on the server for background tiles. I added this topic tho, just for you to anticipate what might be comming next when we create a solid tile. Because solid tiles must stop the player from walking over them and the server must guarantee that this rule is followed, so they must be registered server-side.  
+Background tiles are entirely visual. Their only purpose is to make the world look nicer, there is no rule that needs to be implemented on the server for background tiles. I added this topic just for you to anticipate what might be comming next when we create a solid tile or an npc. Because solid tiles must stop the player from walking over them and the server must guarantee that this rule is followed, so they must be registered server-side. Same for npcs, items, and enemies.  
 For now let's just move on.
 
 ## Client side
+
+### What is a room
 To see our background tile we obviously need a **room**, let's use an existent one for this example, like the InitialRoom, where it all begins, in later wiki pages we are going to implement our own room!  
 
-As you may already have guessed, the same way tiles are made of colors, rooms are made of tiles. So a room is just a matrix (16x16) of tiles! Pretty simple, right? All the rooms, on the client are at: [./client/src/board/BackgroundLayers.ts](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/client/src/board/BackgroundLayers.ts)
+As you may already have guessed, the same way tiles are made of colors, rooms are made of tiles. So a room is just a matrix (16x16) of tiles! Pretty simple, right? All the rooms, on the client can be found at: [./client/src/board/BackgroundLayers.ts](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/client/src/board/BackgroundLayers.ts)
 
 Let's see how the InitialRoom looks like:
 ```
@@ -64,3 +66,31 @@ InitialRoom: [
     [Tiles.FlatGrass, Tiles.FlatGrass, Tiles.FlatGrass, Tiles.FlatGrass, Tiles.FlatGrass, Tiles.Grass2, Tiles.FlatGrass, Tiles.FlatGrass, Tiles.FlatGrass, Tiles.FlatGrass, Tiles.FlatGrass, Tiles.FlatGrass, Tiles.FlatGrass, Tiles.FlatGrass, Tiles.FlatGrass, Tiles.FlatGrass],
   ],
 ```
+That's a lot of tiles! 256 in total! As you can see the tiles are not inserted directly inside the matrix, there is and object cales "Tiles" which have keys that lead to the tile matrix.  
+
+### No empty spaces
+So lets find this object and register our tile. The "Tiles" object is at [./client/src/board/map/tiles/Tiles.ts](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/client/src/board/map/tiles/Tiles.ts).  
+You can see there's also an object called "SolidTiles", I wonder what is it for 🤔... Anyways, lets append our tile matrix at the end of Tiles object, should look something like this:
+```
+export const Tiles = {
+    FlatGrass: [[...
+.....
+.....
+.....
+    OurTile: [[0,0,0,0,0,0,0,0],
+	[0,0,0,0,0,0,0,0],
+	[0,0,Color.Black,0,0,Color.Black,0,0],
+	[0,0,0,0,0,0,0,0],
+	[0,0,0,0,0,0,0,0],
+	[0,Color.Black,0,0,0,0,Color.Black,0],
+	[0,0,Color.Black,Color.Black,Color.Black,Color.Black,0,0],
+	[0,0,0,0,0,0,0,0],],
+}
+```
+**But wait**, did you already noticed something weird? Our example tile is full of "0" values, that means nothing is going to be drawn at that spot, thats where we have not painted anything, but if it's the background how can there be an empty space in it? The answer is, there can't be empty spaces in background tiles, the code will crash at runtime if we try to use this tile on the background.  
+Let's fill our tile, let's make a magma block or something:
+![image](https://user-images.githubusercontent.com/31022286/106368495-9683e500-6328-11eb-967e-3073fb35596a.png)
+
+### Adding it to the room
+Now our matrix has no 0's, we can add it to the Tiles object and then to the room! Remember the "InitialRoom" matrix? Let's change some of the tiles (any "Tile.____") to be **Tile.OurTile** and hit `yarn start` to generate our updated bundle!
+
