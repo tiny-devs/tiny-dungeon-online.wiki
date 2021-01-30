@@ -6,7 +6,7 @@ Basically a sprite is an "image" and a tile is a bundle of data that generates a
 Tiny Land is entirely made of tiles and a tile is just a matrix of [colors](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/client/src/board/map/tiles/Color.ts).  
 The colors in Tiny Land are taken from the [NES color palete](https://en.wikipedia.org/wiki/List_of_video_game_console_palettes#NES).
 
-Now that you know about our building blocks, let's see how it looks like in code. That's one of the first tiles ever created for the game, the small tree:
+Now that you know about our building blocks, let's see how it looks like in code. That's one of the first tiles ever created for the game, the tree:
 ```
 Tree: [[0               ,Color.DarkGreen ,Color.DarkGreen ,Color.DarkGreen ,Color.DarkGreen ,Color.DarkGreen ,Color.DarkGreen ,0               ],
 	[Color.DarkGreen ,Color.DarkGreen ,Color.DarkGreen ,Color.DarkGreen ,Color.DarkGreen ,Color.DarkGreen ,Color.DarkGreen ,Color.DarkGreen ],
@@ -87,7 +87,7 @@ export const Tiles = {
 	[0,0,0,0,0,0,0,0],],
 }
 ```
-**But wait**, did you already noticed something weird? Our example tile is full of "0" values, that means nothing is going to be drawn at that spot, thats where we have not painted anything, but if it's the background how can there be an empty space in it? The answer is, there can't be empty spaces in background tiles, the code will crash at runtime if we try to use this tile on the background.  
+**But wait**, did you notice something weird? Our example tile is full of "0" values, that means nothing is going to be drawn at that spot, thats where we have not painted anything, but if it's the background how can there be an empty space in it? The answer is, there can't be empty spaces in background tiles, the code will crash at runtime if we try to use this tile on the background.  
 Let's fill our tile, let's make a magma block or something:
 ![image](https://user-images.githubusercontent.com/31022286/106368495-9683e500-6328-11eb-967e-3073fb35596a.png)
 
