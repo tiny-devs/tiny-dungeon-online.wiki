@@ -92,5 +92,16 @@ Let's fill our tile, let's make a magma block or something:
 ![image](https://user-images.githubusercontent.com/31022286/106368495-9683e500-6328-11eb-967e-3073fb35596a.png)
 
 ### Adding it to the room
-Now our matrix has no 0's, we can add it to the Tiles object and then to the room! Remember the "InitialRoom" matrix? Let's change some of the tiles (any "Tile.____") to be **Tile.OurTile** and hit `yarn start` to generate our updated bundle!
+Now our matrix has no 0's, we can add it to the Tiles object and then to the room! Remember the "InitialRoom" matrix? Let's change some of the tiles (any "Tile.____") to be **Tile.OurTile** and open a terminal, go to the client folder and type `yarn start` to generate our updated bundle!  
+Next, go to the root folder of the project, open a terminal and type `deno run --allow-net --allow-read --allow-env main.ts`.  
+Now just open the browser and go to `localhost:3000` to see our background tile in all its glory!  
+![image](https://user-images.githubusercontent.com/31022286/106368941-44dd5980-632c-11eb-8515-1250f2fa4f62.png)  
+
+Are you proud? You just added a little piece of hell into the InitialRoom! Let's change all background tiles for that just to see what it looks like  
+![image](https://user-images.githubusercontent.com/31022286/106369017-dc42ac80-632c-11eb-8c06-3b91ec31c26a.png)
+
+Poor dog probably thinking "what the hell is going on".  
+
+## Fin
+That's it for tiles, I hope you enjoyed this tutorial as much as I did making it!
 
