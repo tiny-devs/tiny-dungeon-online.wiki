@@ -18,6 +18,7 @@ You don't need it to run or to develop the project
 `yarn install`
 
 ## Running
+If you're using VS Code, also install the [Deno Extension](https://github.com/denoland/vscode_deno)  
 Since the server is Deno based (Typescript default) and client uses webpack bundling, you'll need two workspaces.  
 I personally open 2 VS Code windows, one of them I open the root folder (for server development), on the other I open the _"client"_ folder (for client development), like so:
 
