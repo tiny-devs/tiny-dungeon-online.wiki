@@ -112,3 +112,5 @@ Poor dog probably thinking "what the hell is going on". ![image](https://user-im
 ## Fin
 That's it for tiles, I hope you enjoyed this tutorial as much as I did making it!
 
+## Next steps
+Now that you added a simple background tile, let's try to create a [solid tile](https://github.com/tiny-devs/tiny-dungeon-online/wiki/Solid-Tiles)
