@@ -39,3 +39,6 @@ Each new save or modification on the server, requires a full stop and rerun the 
 ## That's it!
 After these steps you should be ready to code for the project.  
 But if you wanna know more in depth details of how to contribute, keep reading this wiki!
+
+## Next steps
+Now that you can run the project, how about an overview on [how it all works](https://github.com/tiny-devs/tiny-dungeon-online/wiki/How-it-works)?
