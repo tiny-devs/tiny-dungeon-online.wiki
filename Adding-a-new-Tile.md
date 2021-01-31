@@ -71,7 +71,7 @@ InitialRoom: [
     [Tiles.FlatGrass, Tiles.FlatGrass, Tiles.FlatGrass, Tiles.FlatGrass, Tiles.FlatGrass, Tiles.Grass2, Tiles.FlatGrass, Tiles.FlatGrass, Tiles.FlatGrass, Tiles.FlatGrass, Tiles.FlatGrass, Tiles.FlatGrass, Tiles.FlatGrass, Tiles.FlatGrass, Tiles.FlatGrass, Tiles.FlatGrass],
   ],
 ```
-That's a lot of tiles! 256 in total! As you can see the tiles are not inserted directly inside the matrix, there is and object cales "Tiles" which have keys that lead to the tile matrix.  
+That's a lot of tiles! 256 in total! As you can see the tiles are not inserted directly inside the matrix, there is an object caled "Tiles" which have keys that lead to the tile matrix.  
 
 ### No empty spaces
 So lets find this object and register our tile. The "Tiles" object is at [./client/src/board/map/tiles/Tiles.ts](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/client/src/board/map/tiles/Tiles.ts).  
