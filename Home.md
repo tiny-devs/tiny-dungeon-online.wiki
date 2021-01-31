@@ -6,5 +6,5 @@ Welcome to the official Tiny Land documentation!
 2. [How it works](https://github.com/tiny-devs/tiny-dungeon-online/wiki/How-it-works)
 
 ## Adding content to the game
-1. [Your first tile](https://github.com/tiny-devs/tiny-dungeon-online/wiki/Adding-a-new-Tile)
+1. [Your first tile](https://github.com/tiny-devs/tiny-dungeon-online/wiki/Adding-a-new-Tile)  
   1.1 Making a solid tile
