@@ -18,3 +18,6 @@ Same the other way around, the client sends some instructions, preceded by an "i
 - 4: The client then takes that message and, by the instruction id, it knows the payload contains something like direction and player id, so it can draw on screen a player with that id, moving up.
 
 By checking these files you'll be able to trace exactly the paths that all messages go trhough in order for the game to work, it's pretty simples really.
+
+## Next steps
+Okay, now you know how it works, how about start adding content to the game by creating [your first tile](https://github.com/tiny-devs/tiny-dungeon-online/wiki/Adding-a-new-Tile)?
