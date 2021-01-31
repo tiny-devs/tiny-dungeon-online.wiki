@@ -9,7 +9,7 @@ Basically it all revolves around two files:
 - Server: [./server/clientHandler.ts](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/server/clientHandler.ts)
 - Client: [./client/src/startup/GameClient.ts](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/client/src/startup/GameClient.ts)
 
-These two files keep talking to each other using WebSockets. The server sends a set of instructions, always starting with an "instruction id", the client parses the message, it reads what instruction is comming by it's id, then it know exactly what to expect as payload, then it uses this payload in appropriate places.  
+These two files keep talking to each other using WebSockets. The server sends a set of instructions, always starting with an "instruction id" (actually called `Command` in the code), the client parses the message, it reads what instruction is comming by it's id, then it know exactly what to expect as payload, then it uses this payload in appropriate places.  
 Same the other way around, the client sends some instructions, preceded by an "instruction id", the server decodes the instruction (it doesn't need apecific parsing for each "instruction id" it, since all messages sent from the client are very similar), then it does what it needs to do with the payload.  
 ![image](https://user-images.githubusercontent.com/31022286/106374686-34e16c00-6364-11eb-857d-bdceb058388d.png)  
 - 1: First, a player hits the "W" key and the client sends a walk request to the server, telling it wants to go up
