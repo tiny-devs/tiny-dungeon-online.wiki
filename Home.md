@@ -1,4 +1,4 @@
-# Tiny Land Wiki
+# Tiny Land Dev Wiki
 Welcome to the official Tiny Land documentation!
 
 ## First Steps
