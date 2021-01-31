@@ -7,4 +7,5 @@ Welcome to the official Tiny Land documentation!
 
 ## Adding content to the game
 1. [Your first tile](https://github.com/tiny-devs/tiny-dungeon-online/wiki/Adding-a-new-Tile)  
-  1.1 Making a solid tile
+  1.1 [Making a solid tile](https://github.com/tiny-devs/tiny-dungeon-online/wiki/Solid-Tiles)
+2. Your first room
