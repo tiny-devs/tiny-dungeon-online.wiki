@@ -80,5 +80,5 @@ There it is!!! Cool thing is that if you want to walk past it, you can't, and it
 Just for the sake of curiosity let's add our background tiles and this new solid tiles all togheter in the InitialRoom!  
 ![image](https://user-images.githubusercontent.com/31022286/106391925-727adf00-63ce-11eb-9565-08805dabc8cc.png)
 
-## Done
-Now that you know all about the tiles that make up a basic room, why don't we try creating a whole room?
+## Next steps
+Now that you know all about the tiles that make up a basic room, why don't we try [creating a whole room](https://github.com/tiny-devs/tiny-dungeon-online/wiki/Adding-a-new-Room)?
