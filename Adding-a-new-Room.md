@@ -104,4 +104,4 @@ Now after all this is done, if we go all the way to the south:
 Cool!!
 
 ## Next steps
-How about we let someone live in this house? Let's create a passive NPC and add it to this room!
+How about we let someone live in this house? Let's [create a passive NPC and add it to this room](https://github.com/tiny-devs/tiny-dungeon-online/wiki/Adding-a-new-NPC)!
