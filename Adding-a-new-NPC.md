@@ -17,7 +17,7 @@ If we were to add a new NPC tile, we would have to go to [./client/src/entities/
 
 ## Creating the NPC
 All information of the NPC stays on the server, on the folder [./server/entities/npcs](https://github.com/tiny-devs/tiny-dungeon-online/tree/master/server/entities/npcs), in this case, since it's a passive NPC, lets open the subfolder [passive](https://github.com/tiny-devs/tiny-dungeon-online/tree/master/server/entities/npcs/passive).  
-Here we see some subfolders, divided by location, let's not care about this now and just create a file in here. Let's call our NPC "lonelyMan" since he lives alone.  
+Here we see some subfolders, divided by races and locations, let's not care about this now and just create a file in here. Let's call our NPC "lonelyMan" since he lives alone.  
 ![image](https://user-images.githubusercontent.com/31022286/106525863-66bd1480-64c3-11eb-9615-d4430ff5da01.png)  
 
 Paste this code inside the file:
@@ -32,13 +32,13 @@ export default class LonelyMan extends NpcBase {
 }
 ```
 
-You'll notice it extends `NpcBase` and constructs it by passing some arguments, you can inspect on code what each one of them mean, but the most important are the first 3:
+You'll notice it extends `NpcBase` and constructs it by passing some arguments, you can inspect the code to see what each one of them mean, but the most important are the first 3:
 - The tile it refers to: `Npcs.CityOldMale2`
 - If it's agressive
 - It's "name". The name is important for quests, since we use this name to know which npc is involved in certain step of the quest.
 
 ## Npc Spawns
-The only thing left is telling where we want this NPC to be in Tiny Land. Let's go to [./server/map/npcSpawns.ts](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/server/map/npcSpawns.ts) and, to the NpcSpawns object let's append OurRoom's NPC spawns:  
+The only thing left is telling where we want this NPC to be in Tiny Land. Let's go to [./server/map/npcSpawns.ts](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/server/map/npcSpawns.ts) and, to the `NpcSpawns` object let's append OurRoom's NPC spawns:  
 ```ts
 OurRoom: [[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
   [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
