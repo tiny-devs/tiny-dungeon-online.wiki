@@ -11,3 +11,7 @@ Welcome to the official Tiny Land documentation!
 2. [Your first room](https://github.com/tiny-devs/tiny-dungeon-online/wiki/Adding-a-new-Room)
 3. [Your first NPC](https://github.com/tiny-devs/tiny-dungeon-online/wiki/Adding-a-new-NPC)  
   3.1 Your first agressive NPC (enemy)
+4. Your first quest
+
+## The code and new features
+1. Where to find things
