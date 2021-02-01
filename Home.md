@@ -10,3 +10,4 @@ Welcome to the official Tiny Land documentation!
   1.1 [Making a solid tile](https://github.com/tiny-devs/tiny-dungeon-online/wiki/Solid-Tiles)
 2. [Your first room](https://github.com/tiny-devs/tiny-dungeon-online/wiki/Adding-a-new-Room)
 3. [Your first NPC](https://github.com/tiny-devs/tiny-dungeon-online/wiki/Adding-a-new-NPC)
+  3.1 Your first agressive NPC (enemy)
