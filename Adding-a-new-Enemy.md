@@ -100,4 +100,4 @@ Now if we run `yarn start` on the client and `deno run --allow-net --allow-read 
 Can't believe I'm actually fighting teeth.
 
 ## Next steps
-Okay, now we have our very own enemie, let's create a quest in which the lonely man asks us to kill evil denture.
+Okay, now we have our very own enemie, let's [create a quest](https://github.com/tiny-devs/tiny-dungeon-online/wiki/Adding-a-new-Quest) in which the lonely man asks us to kill evil denture.
