@@ -93,4 +93,4 @@ Now if we try to speak to Lonely Man:
 ![image](https://user-images.githubusercontent.com/31022286/106527297-cb796e80-64c5-11eb-8f99-ad7182e3f633.png)  
 
 ## Next steps
-How about agressive NPCs? Maybe we could create one, then Lonely Man gives us a quest to kill it!
+How about agressive NPCs? Maybe we [could create one](https://github.com/tiny-devs/tiny-dungeon-online/wiki/Adding-a-new-Enemy), then Lonely Man gives us a quest to kill it!
