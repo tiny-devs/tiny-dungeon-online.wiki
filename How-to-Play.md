@@ -14,6 +14,7 @@ As the name says, it a simple, tiny game, there's no secret to it:
 - if you start a fight with some enemy, you can't fight any other before you kill the current enemy, unless you leave the room
 - enemies have levels, just like you, so becareful, the far south/east you move, the stronger the enemies are
 - enemies can drop coffee or gear
+- click an npc to see its stats and drops
 
 ### Items
 - you can pick items by walking on them
@@ -25,11 +26,13 @@ As the name says, it a simple, tiny game, there's no secret to it:
 ### NPCs and Quests
 - to talk to an npc just move towards it
 - if a red text shows up, it means you started a quest
+- click an npc to see its name
 
 ### Misc
 - press enter to focus on the chat
 - the chat has a limit of 50 characters
   - be nice to the bros online
+- click any other player to see its stats and gear
 - click "exit" to securely leave the game (your data will be safe. The game has an auto-save only from five to five minutes)
 
 - since it's a "hobby tier" dynos on heroku, the server sometimes might be laggy, or just crash.
