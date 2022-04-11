@@ -19,7 +19,7 @@ As the name says, it a simple, tiny game, there's no secret to it:
 ### Items
 - you can pick items by walking on them
 - you can drop items by right-clicking (or dragging your finger, on mobile)
-  - you can't drop more than one item on the same spot (neither can enemies, so don't kill them if they're on top of an item, because this will make them drop nothing new)
+  - you can't drop more than one item on the same spot (neither can enemies, so don't kill them if they're on top of an item, because this will prevent them from droping new stuff)
 - you can use items (consume, or wear) by left clicking (or touching)
   - to remove gear, just click on it again (you must have inventory space tho)
 
