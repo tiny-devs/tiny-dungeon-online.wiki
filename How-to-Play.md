@@ -28,6 +28,12 @@ As the name says, it a simple, tiny game, there's no secret to it:
 - if a red text shows up, it means you started a quest
 - click an npc to see its name
 
+### Stores
+- if an NPC is a merchant, when you move towards it, you'll be prompted with the options "buy" and "sell"
+  - if you click buy, the items this NPC sells will show up with the price right bellow each item, in red
+  - if you click sell, your items will show up with the price right bellow each item, in green
+- once an item is sold or bought your inventory and GP will be updated accordingly
+
 ### Misc
 - press enter to focus on the chat
 - the chat has a limit of 50 characters
