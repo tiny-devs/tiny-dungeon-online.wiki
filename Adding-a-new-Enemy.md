@@ -16,7 +16,7 @@ But let's then dive a little deeper and actually create a new NPC tile this time
 
 ## Files involved
 As mentioned in the previous article, the files involved in the creation of any NPC are:
-- [./server/Enums.ts](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/server/Enums.ts#L140)
+- [./shared/Enums.ts](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/shared/Enums.ts)
 - [./client/src/entities/Npcs.ts](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/client/src/entities/Npcs.ts)
 - [./server/entities/npcs/passive](https://github.com/tiny-devs/tiny-dungeon-online/tree/master/server/entities/npcs/passive)
 - [./server/map/npcSpawns.ts](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/server/map/npcSpawns.ts)
