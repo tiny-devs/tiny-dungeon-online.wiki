@@ -10,7 +10,7 @@ and in the end, a quest gives you some reward. In Tiny Land there are 2 types of
 Let's go ahead and create our own quest, where Lonely Man asks us to kill Evil Denture.
 
 ## Files involved
-- [./server/Enums.ts](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/server/Enums.ts#L279)
+- [./shared/Enums.ts](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/shared/Enums.ts#L332)
 - [./server/entities/npcs/quests/humans](https://github.com/tiny-devs/tiny-dungeon-online/tree/master/server/entities/npcs/quests/humans) folder
 - [./server/entities/npcs/passive](https://github.com/tiny-devs/tiny-dungeon-online/tree/master/server/entities/npcs/passive) (where our NPC is)
 
