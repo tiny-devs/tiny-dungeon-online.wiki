@@ -2,13 +2,13 @@ In the last chapter we created a room, with a lonely house next to a water well.
 
 ## Files involved
 To create an NPC we are going to be looking at a couple locations in our code. They are:
-- [./server/Enums.ts](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/server/Enums.ts#L140)
+- [./shared/Enums.ts](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/shared/Enums.ts)
 - [./client/src/entities/Npcs.ts](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/client/src/entities/Npcs.ts)
 - [./server/entities/npcs/passive](https://github.com/tiny-devs/tiny-dungeon-online/tree/master/server/entities/npcs/passive)
 - [./server/map/npcSpawns.ts](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/server/map/npcSpawns.ts)
 
 ## NPC enum
-In the [Enums](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/server/Enums.ts#L140) file, there is an enum called "Npcs". This enum serves as an identifier for the tile used on any npc. If you want an NPC to look like a zombie, you can set it's id to be `Npcs.Zombie`, if you want to create a new tile for an NPC, don't forget to add it's name in this enum.  
+In the [Enums](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/shared/Enums.ts#L250) file, there is an enum called "Npcs". This enum serves as an identifier for the tile used on any npc. If you want an NPC to look like a zombie, you can set it's id to be `Npcs.Zombie`, if you want to create a new tile for an NPC, don't forget to add it's name in this enum.  
 Since there's already a lot of NPC's tiles, let's use an existent one, just keep in mind that if you want to create a new one, you'll have to append its name in this enum.
 
 ## NPC tile
