@@ -1,4 +1,4 @@
-Quests are simple things if you think about it. All of them consist of one thing: steps. A quest is a list of steps, each step of a quest you need to do some thing. In Tiny Land you can do [five](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/server/Enums.ts#L289) different things:  
+Quests are simple things if you think about it. All of them consist of one thing: steps. A quest is a list of steps, each step of a quest you need to do some thing. In Tiny Land you can do [five](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/shared/Enums.ts#L342) different things:  
 - Kill a certain amount of certain types of enemies
 - Talk to a specific NPC
 - Reach a certain level before continuing
