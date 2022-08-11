@@ -2,21 +2,21 @@ As we learned before, a room is made of 2 matrixes of 16x16 background and solid
 
 ## Files involved
 There are a few files involved in the creation of a room. They are:
-- [./server/Enums.ts](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/server/Enums.ts) and [./client/src/models/Enums.ts](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/client/src/models/Enums.ts) (these two might be on [shared](https://github.com/tiny-devs/tiny-dungeon-online/tree/master/shared) in the future)
+- [./shared/Enums.ts](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/shared/Enums.ts)
 - [./shared/solidLayers.ts](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/shared/solidLayers.ts) and [./client/src/board/BackgroundLayers.ts](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/client/src/board/BackgroundLayers.ts)
 - [./server/map/npcSpawns.ts](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/server/map/npcSpawns.ts)
 
 Let's dive into them by order
 
 ## Rooms enums
-If you look at [./server/Enums.ts](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/server/Enums.ts) (in the future this file might be in the "[shared](https://github.com/tiny-devs/tiny-dungeon-online/tree/master/shared)" folder) you'll notice an enum with a lot of room id's. The enum is called "Rooms" and has all of the existing rooms in game in order, from left to right, top to bottom, on the 10x10 rooms matrix that forms our whole map.  
+If you look at [./shared/Enums.ts](https://github.com/tiny-devs/tiny-dungeon-online/blob/master/shared/Enums.ts) you'll notice an enum with a lot of room id's. The enum is called "Rooms" and has all of the existing rooms in game in order, from left to right, top to bottom, on the 10x10 rooms matrix that forms our whole map.  
 It follows this room's ids map (notice that the black text on top of each room matches the names on the Rooms enum):  
 ![](https://user-images.githubusercontent.com/31022286/99325387-066bee80-2855-11eb-912a-66920403c11b.png)  
 
 If we think about this order, the next room must be in a new row on the bottom of the map's 10x10 matrix. Right there:  
 ![image](https://user-images.githubusercontent.com/31022286/106393173-642fc180-63d4-11eb-9d09-3ce998b9cb72.png)
 
-So let's go ahead and add our room id into both Room's enums (client and server):  
+So let's go ahead and add our room id into the Room's enum:  
 ```js
 export enum Rooms {
     InitialRoom = 0,
